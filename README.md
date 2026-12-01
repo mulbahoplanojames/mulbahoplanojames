@@ -1,85 +1,56 @@
 # Hi, I'm Oplano James Mulbah 👋
 
-Software Engineer | Agile Methodologies | Full-Stack Web Developer | UI/UX Designer
+**Full-Stack Software Engineer | Web Application Developer | UI/UX Enthusiast**
 
-I build scalable, user-focused web applications and software that solve real-world problems. I enjoy turning ideas into intuitive digital experiences through clean code, thoughtful design, and modern development practices.
+I am a Full-Stack Software Engineer passionate about designing and developing scalable, user-focused software solutions. I enjoy building web applications, digital platforms, and management systems that solve real-world problems through clean code, thoughtful architecture, and intuitive user experiences.
 
- ## About Me
- 
-- 💻 Full-Stack Software Engineer
-- 🎨 Passionate about UI/UX Design and Product Development
-- 🌱 Continuously learning modern web technologies and software architecture
-- 🤝 Open to Open Source collaboration and impactful projects
-- ⚡ Strong advocate for clean code, accessibility, and great user experiences
+## About Me
 
-## 🛠 Tech Stack
+- 💻 Focused on Full-Stack Software Development.
+- 🏗️ Interested in Software Architecture and System Design.
+- 🎨 Passionate about UI/UX Design and Product Development.
+- 🌱 Continuously learning and improving my engineering skills.
+- 🤝 Active in Open Source and collaborative software projects.
 
-### Frontend
+## Technical Skills
 
-- React
-- Next.js
-- TanStack Start
-- TypeScript
-- JavaScript
+**Frontend Development**
+- React.js, Next.js, TypeScript, JavaScript
 - Tailwind CSS
 
-### Backend
+**Backend Development**
+- Node.js, Express.js, REST APIs
+- NestJS
 
-- Node.js
-- Express.js
-- REST APIs
-
-### Database
-
-- MongoDB
-- PostgreSQL
-- MySQL
+**Databases & ORM**
+- MongoDB, PostgreSQL, MySQL
 - Prisma
 
-### Tools
+**Tools & Platforms**
+- Git & GitHub, Docker, Postman
+- Figma, VS Code
 
-- Git & GitHub
-- Figma
-- Docker
-- Postman
-- VS Code
+## Areas of Interest
 
-## 📌 What I Build
-
-- Full-Stack Web Applications
-- SaaS Platforms
-- Management Systems
-- REST APIs
-- Admin Dashboards
-- Responsive Websites
-- UI/UX Prototypes
-  
-## 🌍 Currently Working On
-
-- Modern Healthcare Management Platform
-- University Sports Management System
-- Open Source Contributions
-- AI-powered Web Applications
-
-## 🤝 Let's Collaborate
-
-I'm interested in collaborating on:
-
-- Open Source Projects
-- Full-Stack Applications
-- React & Next.js Projects
-- Node.js APIs
+- Full-Stack Application Development
+- Software Architecture & System Design
+- API Development & Integration
 - UI/UX Design
-- Software Engineering Projects
+- Open Source Software
+- Scalable Digital Solutions
 
-## 📫 Contact Me
+## Current Focus
 
-I'm always open to new opportunities and collaborations. Feel free to reach out!
+- Building and improving real-world software applications.
+- Exploring software architecture and scalable system design.
+- Contributing to open-source projects.
+- Developing solutions that address practical challenges.
 
-- **Email**: [mulbahjamesoplano@gmail.com](mailto:mulbahjamesoplano@gmail.com)
-- **LinkedIn**: [Oplano James Mulbah](https://www.linkedin.com/in/oplano-james-mulbah/)
-- **Portfolio**: [Oplanojames](https://oplanojames.vercel.app/)
+## Let's Connect
 
-## 🌟 Let's Connect
+I'm always open to meaningful collaborations, open-source contributions, and opportunities to build impactful software.
 
-I'm active on [Twitter](https://x.com/JamesOplan23726) and [GitHub](https://github.com/mulbahoplanojames), where I share my work, thoughts on web development, and engage with the community.
+- **Email:** [mulbahjamesoplano@gmail.com](mailto:mulbahjamesoplano@gmail.com)
+- **LinkedIn:** [Oplano James Mulbah](https://www.linkedin.com/in/oplano-james-mulbah/)
+- **Portfolio:** [oplanojames.vercel.app](https://oplanojames.vercel.app/)
+- **X:** [@JamesOplan23726](https://x.com/JamesOplan23726)
